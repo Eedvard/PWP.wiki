@@ -299,8 +299,8 @@ In this section you can get a maximum of 2.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Create ER Diagram and Wiki page|Jesse Korhonen|1h| 
-|Base models|Jesse Korhonen|0.5h| 
+|Create ER Diagram and Wiki page||1h| 
+|Base models||0.5h| 
 |Database tests|Eetu Haapamäki|3h| 
 |Model Relationships|Samuli Helttunen|1h| 
 |||| 
