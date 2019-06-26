@@ -119,11 +119,7 @@ You can get a maximum of 2.5 points after completing this section.
 |:------------------- |:------------|:--------------------|
 |Recipe collection| api/recipes|  Library of recipes in the database                 |
 |Recipe item      | api/recipes/{id}| A recipe for a meal                    |
-|Meal collection  | api/meals|  Library of meals in the database                 |
-|Meal item        | api/meals/{id}| A meal                |
 |Users | api/users/{id} | A sepcific user |
-|Weekly plan collection | api/users/{user_id}/plans | Usesr weekly plans
-|Weekly plan | api/users/{user_id}/plans/{plan_id} | The weekly plan which consists of meals user has selected
 |Shopping list | /api/users/{user_id}/plans/{plan_id}/shoppinglist | Shopping list for the weekly meal plan |
 
 ![State machine](https://github.com/JKorhonen/PWP/blob/master/wiki/PWP.png)
@@ -170,11 +166,8 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------ |:------:|:-----:|:-------:|:------:|:--------:|
 |Recipe Collection|X|||X|| 
-|Recipe|X|X|||X|  
-|Meals Collection|X|||X||  
+|Recipe|X|X|||X|   
 |Users|X|X|||X| 
-|Weekly plan collection|X|||X||
-|Weekly plan|X|X||X|
 |Shopping list|X|X|||
 
 :pencil2: *Do not forget to include the sequence diagram*
