@@ -240,20 +240,15 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-After a fast Google search with search terms "recipes API", we found a Quora article that did point out few API's that have pretty similar structure to our API design.
+After a fast Google search with search terms "recipes API", we found a Quora article that did point out few API's that have a pretty similar structure to our API design.
 
 We found Spoonacular as a related RESTful API and it has similar concepts
-to data types that we were planning to use. Spoonacular also offers
-endpoints to methods like classify that weren't in our plan but could be helpful to the applications that use our API. Spoonacular is REST
+to the data types we were planning to use. Spoonacular also offers endpoints to methods like classify that weren't in our plan but could be helpful to the applications that use our API. Spoonacular is REST
 API because it uses http methods (POST, GET) and has clear endpoints.
 
-Spoonacular [lists](https://spoonacular.com/food-api/apps) on it 
-site many applications that use the API and one notable service that
-can use the API is Amazon Echo Skill. Amazon Echo Skill allows to get
-data from API via voice commands.
+Spoonacular [has listed](https://spoonacular.com/food-api/apps) different applications that use the API and one notable service that can use the API is Amazon Echo Skill. Amazon Echo Skill allows data retrieval from the API with voice commands.
 
-
-With our search we did also find out that there is usable schemas for our concepts in schema.org.
+With our search we also found out that there are usable schemas for our concepts in schema.org.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
