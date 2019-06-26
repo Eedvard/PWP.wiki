@@ -122,7 +122,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Users | api/users/{id} | A sepcific user |
 |Shopping list | /api/users/{user_id}/plans/{plan_id}/shoppinglist | Shopping list for the weekly meal plan |
 
-![State machine](https://github.com/JKorhonen/PWP/blob/master/wiki/PWP.png)
+![State machine](https://github.com/Eedvard/PWP/blob/master/wiki/statemachine.png)
 :pencil2: *Draw here your state machine diagram*
 
 
