@@ -93,7 +93,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: *Write here your description*
 
-Don't Starve API will provide the user meal plans and other related resources like recipes, ingredients and articles that are related to the meals that you will make. Media that is provided via API can be used to build many different kind of software from a simple shopping list to a full featured meal planner and ingredients database.
+Don't Starve API will provide the user recipes, ingredients and articles that are related to the meals that you will make. Media that is provided via API can be used to build many different kind of software from a simple shopping list to a recipe and ingredients database.
 
 API will be useful to everyone who needs that kind of data and users are encouraged to improve the provided data and also use it for their programs to offer information to their customers. 
 
@@ -145,26 +145,14 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
-### A Meal plan
-The main concept of our API is the meal plan. User may generate a meal plan for one week or more. The meal plan will include details about the meals such like breakfast, lunch, dinner and evening snack. The user may also include irregular meals such as the workplace lunch.
-
-### A Meal
-A Meal is a concept that contains all parts of dishes and may contain one or more recipes to make it. For example there may be a main dish like boiled potatoes and meat sauce with salad as a side dish. The meal can also include beverages like milk.
-
 ### A Recipe
-A recipe will tell how to make the dish or a part of it. Recipes are for single parts that user may do alone or mix and match in meal. Users may comment on a recipe and link to the products they may think work well or not so well with this recipe.
+A recipe will tell how to make the dish or a part of it. Users may a recipe a rating.
 
 ### A Shopping list
-The shopping list is a second major concept in API as it allows users to plan their shopping. The shopping list is built once or twice in a week and it contains the priced products available from the selected shop. The user may also change the shopping list to show just the ingredients required.
+The shopping list is a second major concept in API as it allows users to plan their shopping. The user may copy the recipe's ingredient list into the shopping list.
 
-### A Ingredient
-Part of recipe that isn't any single product and is more of a generalized concept. Product may contain more than one ingredient like a meat mix.
-
-### A Product
-Product that you may get from a store and contains price information that the user or a third party API may provide.
-
-### A Market
-Details about the store, its location and comments from users about it.
+### An Ingredient
+Ingredients are the foodstuff required by the recipe. The ingredients also have their nutrition information.
 
 ### Relationships
 ![Concept relationships](https://github.com/JKorhonen/PWP/blob/master/wiki/concept_relationships.jpg)
@@ -208,10 +196,7 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 :pencil2: *Write here your text*
 
-### Client 1: Meal planner
-Client will extensively use all features of Don't Starve API and it focuses mainly on using the meal plan part of it. It will also link the other details like recipes and ingredients and related products. 
-
-### Client 2: Recipe database
+### Client 1: Recipe database
 Client will use recipes and ingredients parts of API. User may write new recipes and adjust it into ingredients and with used ingredients API will mark recipe with tags like "gluten-free" and "vegan". Recipe database can then make the user a shopping list.
 
 ## Related work
@@ -255,13 +240,12 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-After fast Google search with search terms: "recipes API" we found Quora article that did point out few API:s that have pretty similar structure to our API design.
+After a fast Google search with search terms "recipes API", we found a Quora article that did point out few API's that have pretty similar structure to our API design.
 
-We found Spoonacular as a related RESTful API and it have similar concepts
+We found Spoonacular as a related RESTful API and it has similar concepts
 to data types that we were planning to use. Spoonacular also offers
-endpoints to methods like classify that wasn't in our plan but may
-be helpful to applications that will use our API. Spoonacular is REST
-API because it uses http methods (POST, GET) and have clear endpoints.
+endpoints to methods like classify that weren't in our plan but could be helpful to the applications that use our API. Spoonacular is REST
+API because it uses http methods (POST, GET) and has clear endpoints.
 
 Spoonacular [lists](https://spoonacular.com/food-api/apps) on it 
 site many applications that use the API and one notable service that
@@ -269,7 +253,7 @@ can use the API is Amazon Echo Skill. Amazon Echo Skill allows to get
 data from API via voice commands.
 
 
-With our search we did also find out that there is usable schemas for our conceptsin schema.org.
+With our search we did also find out that there is usable schemas for our concepts in schema.org.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
