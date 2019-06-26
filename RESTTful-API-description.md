@@ -155,7 +155,7 @@ The shopping list is a second major concept in API as it allows users to plan th
 Ingredients are the foodstuff required by the recipe. The ingredients also have their nutrition information.
 
 ### Relationships
-![Concept relationships](https://github.com/JKorhonen/PWP/blob/master/wiki/concept_relationships.jpg)
+![Concept relationships](https://github.com/Eedvard/PWP/blob/master/wiki/relationships.png)
 
 ## API uses
 ---
