@@ -107,7 +107,7 @@ You can get a maximum of 3 points after completing this section.
 ---
 
 **Figure 1** Entity Relationship Diagram of database design
-![Database ER diagram](https://github.com/JKorhonen/PWP/blob/master/wiki/db_design.png)
+![Database ER diagram](https://github.com/Eedvard/PWP/blob/master/wiki/database.png)
 
 | Model                  	| Atribute                 	| Type         	| Restrictions                                                   	| Description                             	| Characteristics             	| Links                                   	|
 |------------------------	|--------------------------	|--------------	|----------------------------------------------------------------	|-----------------------------------------	|-----------------------------	|-----------------------------------------	|
