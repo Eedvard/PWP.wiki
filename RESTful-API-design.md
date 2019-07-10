@@ -120,6 +120,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Recipe collection| api/recipes|  Library of recipes in the database                 |
 |Recipe item      | api/recipes/{id}| A recipe for a meal                    |
 |Step      | api/recipes/{id}/steps/{step_id}| A step for a recipe                    |
+|Ingredient      | api/recipes/{id}/ingredients/{ingredient_id}| An ingredient of a recipe                    |
 |Users | api/users/{id} | A sepcific user |
 |Shopping list | /api/users/{user_id}/plans/{plan_id}/shoppinglist | Shopping list for the weekly meal plan |
 
