@@ -171,7 +171,7 @@ ___
 |Recipe|X|X|||X|   
 |Step|X|X|||X|   
 |Ingredient|X|X|||X|   
-|Users|X|X|||X| 
+|Users|X|X||X|X| 
 |Shopping list|X|X|||
 
 :pencil2: *Do not forget to include the sequence diagram*
