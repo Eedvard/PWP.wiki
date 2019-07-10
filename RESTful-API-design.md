@@ -169,8 +169,8 @@ ___
 |:------ |:------:|:-----:|:-------:|:------:|:--------:|
 |Recipe Collection|X|||X|| 
 |Recipe|X|X|||X|   
-|Step||X|||X|   
-|Ingredient||X|||X|   
+|Step|X|X|||X|   
+|Ingredient|X|X|||X|   
 |Users|X|X|||X| 
 |Shopping list|X|X|||
 
