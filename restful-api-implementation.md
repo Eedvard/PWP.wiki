@@ -40,6 +40,19 @@ You can get a maximum of 19 points after completing this section. More detailed 
 
 ## List of implemented resources
 
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------ |:------:|:-----:|:-------:|:------:|:--------:|
+|Recipe Collection|X|||X|| 
+|Recipe|X|X|||X|  
+|Step Collection|X|||X||  
+|Step|X|X|||X| 
+|Ingredient Collection|X|||X||   
+|Ingredient|X|X|||X|   
+|User Collection|X|||X|| 
+|User|X|X|||X| 
+|Shopping list Collection|X|||X|| 
+|Shopping list|X|X||X|
+
 ---
 <details>
 <summary>
