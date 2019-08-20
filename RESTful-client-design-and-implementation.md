@@ -113,8 +113,6 @@ You can get a maximum of 2.0 points in this section:
 ---
 
 
-![Concept relationships](https://github.com/Eedvard/PWP/blob/master/wiki/recipeusercase.png)
-
 :pencil2: *Write here your text*
 
 
