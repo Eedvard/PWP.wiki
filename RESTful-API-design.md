@@ -119,10 +119,13 @@ You can get a maximum of 2.5 points after completing this section.
 |:------------------- |:------------|:--------------------|
 |Recipe collection| api/recipes|  Library of recipes in the database                 |
 |Recipe item      | api/recipes/{id}| A recipe for a meal                    |
+|Step collection| api/recipes/{id}/steps/| Collections of the steps of the specific recipe                |
 |Step      | api/recipes/{id}/steps/{step_id}| A step for a recipe                    |
+|Ingredient collection| api/recipes/{id}/ingredients/| Collections of the ingredients of the specific recipe |
 |Ingredient      | api/recipes/{id}/ingredients/{ingredient_id}| An ingredient of a recipe                    |
-|Users | api/users/{id} | A sepcific user |
-|Shopping list | /api/users/{user_id}/plans/{plan_id}/shoppinglist | Shopping list for the weekly meal plan |
+|Users | api/users/{id}/ | A single user |
+|Shopping list collection| /api/users/{username}/shoppinglist/ | Collection of the shoppinglists of the user |
+|Shopping list | /api/users/{username}/shoppinglist/{list_id}/ | Shopping list of a user |
 
 ![State machine](https://github.com/Eedvard/PWP/blob/master/wiki/statemachine.png)
 :pencil2: *Draw here your state machine diagram*
