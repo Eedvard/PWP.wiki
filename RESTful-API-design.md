@@ -126,8 +126,8 @@ You can get a maximum of 2.5 points after completing this section.
 |Users | api/users/{username}/ | A single user |
 |Shopping list collection| /api/users/{username}/shoppinglist/ | Collection of the shoppinglists of the user |
 |Shopping list | /api/users/{username}/shoppinglist/{list_id}/ | Shopping list of a user |
-|Shopping list ingredient collection| api/recipes/{recipe_id}/ingredients/| Collections of the ingredients of the specific shopping list |
-|Shopping list ingredient      | /users/{username}/shoppinglist/{list_id}/ingredients/{ingredient_id}/| An ingredient of a shopping list                    |
+|Shopping list ingredient collection| /api/users/{username}/shoppinglist/{list_id}/ingredients/| Collections of the ingredients of the specific shopping list |
+|Shopping list ingredient      | /api/users/{username}/shoppinglist/{list_id}/ingredients/{ingredient_id}/| An ingredient of a shopping list                    |
 
 ![State machine](https://github.com/Eedvard/PWP/blob/master/wiki/statemachine.png)
 :pencil2: *Draw here your state machine diagram*
