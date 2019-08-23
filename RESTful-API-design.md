@@ -168,11 +168,15 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------ |:------:|:-----:|:-------:|:------:|:--------:|
 |Recipe Collection|X|||X|| 
-|Recipe|X|X|||X|   
-|Step|X|X|||X|   
+|Recipe|X|X|||X|  
+|Step Collection|X|||X||  
+|Step|X|X|||X| 
+|Ingredient Collection|X|||X||   
 |Ingredient|X|X|||X|   
-|Users|X|X||X|X| 
-|Shopping list|X|X|||
+|User Collection|X|||X|| 
+|User|X|X|||X| 
+|Shopping list Collection|X|||X|| 
+|Shopping list|X|X||X|
 
 :pencil2: *Do not forget to include the sequence diagram*
 
