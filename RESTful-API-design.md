@@ -117,15 +117,17 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:------------------- |:------------|:--------------------|
-|Recipe collection| api/recipes|  Library of recipes in the database                 |
-|Recipe item      | api/recipes/{recipe_id}| A recipe for a meal                    |
+|Recipe collection| api/recipes/|  Library of recipes in the database                 |
+|Recipe item      | api/recipes/{recipe_id}/| A recipe for a meal                    |
 |Step collection| api/recipes/{recipe_id}/steps/| Collections of the steps of the specific recipe           |
 |Step      | api/recipes/{recipe_id}/steps/{step_id}| A step for a recipe                    |
-|Ingredient collection| api/recipes/{recipe_id}/ingredients/| Collections of the ingredients of the specific recipe |
-|Ingredient      | api/recipes/{recipe_id}/ingredients/{ingredient_id}| An ingredient of a recipe                    |
+|Recipe ingredient collection| api/recipes/{recipe_id}/ingredients/| Collections of the ingredients of the specific recipe |
+|Recipe ingredient      | api/recipes/{recipe_id}/ingredients/{ingredient_id}| An ingredient of a recipe                    |
 |Users | api/users/{username}/ | A single user |
 |Shopping list collection| /api/users/{username}/shoppinglist/ | Collection of the shoppinglists of the user |
 |Shopping list | /api/users/{username}/shoppinglist/{list_id}/ | Shopping list of a user |
+|Shopping list ingredient collection| api/recipes/{recipe_id}/ingredients/| Collections of the ingredients of the specific shopping list |
+|Shopping list ingredient      | /users/{username}/shoppinglist/{list_id}/ingredients/{ingredient_id}/| An ingredient of a shopping list                    |
 
 ![State machine](https://github.com/Eedvard/PWP/blob/master/wiki/statemachine.png)
 :pencil2: *Draw here your state machine diagram*
