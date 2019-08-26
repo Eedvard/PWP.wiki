@@ -129,7 +129,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Shopping list ingredient collection| /api/users/{username}/shoppinglist/{list_id}/ingredients/| Collections of the ingredients of the specific shopping list |
 |Shopping list ingredient      | /api/users/{username}/shoppinglist/{list_id}/ingredients/{ingredient_id}/| An ingredient of a shopping list                    |
 
-![State machine](https://github.com/Eedvard/PWP/blob/master/wiki/statemachine.png)
+![State machine](https://github.com/Eedvard/PWP/blob/master/wiki/statemachine2.png)
 :pencil2: *Draw here your state machine diagram*
 
 
