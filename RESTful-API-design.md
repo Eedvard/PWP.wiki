@@ -316,5 +316,5 @@ You can get a maximum of 8 points in this section:
 |||| 
 |API documentation|Samuli Helttunen|2h| 
 |API documentation|Eetu Haapamäki|4h| 
-|API programming|Eetu Haapamäki|7h| 
+|||| 
 |||| 
