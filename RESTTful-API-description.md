@@ -253,7 +253,7 @@ With our search we also found out that there are usable schemas for our concepts
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Documentation|Eetu Haapamäki|4h| 
 |||| 
 |||| 
 |||| 
