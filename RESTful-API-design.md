@@ -308,6 +308,8 @@ You can get a maximum of 8 points in this section:
 
 :pencil2: *Write here your text*
 
+Don't Starve API does not store session data and only manages the creation, edits and deletions of the resources available to the user. The items in the resources are each marked with a unique id and they all use the methods GET, POST, PUT and DELETE.
+
 
 
 ## Resources allocation
