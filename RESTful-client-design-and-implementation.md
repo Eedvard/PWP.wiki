@@ -273,7 +273,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Client programming|Eetu Haapamäki|6h| 
-|||| 
-|||| 
+|Client programming|Samuli Helttunen|4h| 
+|User case diagrams|Samuli Helttunen|1h| 
 |||| 
 |||| 
