@@ -114,6 +114,8 @@ You can get a maximum of 2.0 points in this section:
 
 
 :pencil2: *Write here your text*
+![](https://github.com/Eedvard/PWP/blob/master/wiki/recipeuserdiagram.png?raw=true)
+![](https://github.com/Eedvard/PWP/blob/master/recipeuserdiagram2.png?raw=true)
 
 
 
