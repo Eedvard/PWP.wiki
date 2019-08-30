@@ -78,6 +78,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+We originally wanted to have functionality to add all ingredients of a recipe to shopping list but it was left out of the project. Other functionality that was thought of but was left out was rating or like system for recipes. The first one of those functionalities would be really easy to implement and the like system would be easy too but would require adding or changing the database models.
+
+The client is really barebone and we should design completely new one that works in a browser.
 
 
 ## Lessons learnt
@@ -117,7 +120,7 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
-
+Our early design was overly complicated and we constantly had to cut stuff to make it in time. This led to a lot of wasting time on trying to implement functionalities that are not on the final implementation. We should have started smaller and then added more stuff as the project went on.
 
 ## Comments about the project
 
@@ -193,6 +196,8 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+
+Sometimes the lovelace exercise checker crashes without giving a reason for it. This makes it harder to debug the code when you cant replicate the situation on your own machine.
 
 # Project management
 ---
