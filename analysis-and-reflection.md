@@ -159,7 +159,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+Easiest parts where the ones that we were more familiar with like database design and implementation.
 
+Hardest parts were some of the new stuff. At first, the hypermedia caused a lot of confusion and we had to remake a lot of it later to make it function properly.
 
 ## Comments about the course
 
