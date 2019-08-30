@@ -208,7 +208,7 @@ In this section you can get a maximum of <strong>14</strong> points:
 </details>
 
 ---
-<img src="https://github.com/Eedvard/PWP/blob/master/wiki/test.png" width="1860" height="359">
+<img src="https://github.com/Eedvard/PWP/blob/master/wiki/test.png" width="1395" height="270">
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
