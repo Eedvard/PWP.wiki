@@ -208,7 +208,7 @@ In this section you can get a maximum of <strong>14</strong> points:
 </details>
 
 ---
-![State machine](https://github.com/Eedvard/PWP/blob/master/wiki/test.png)
+<img src="https://github.com/Eedvard/PWP/blob/master/wiki/test.png" width="1700" height="359">
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
