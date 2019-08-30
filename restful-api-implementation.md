@@ -208,7 +208,7 @@ In this section you can get a maximum of <strong>14</strong> points:
 </details>
 
 ---
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+![State machine](https://github.com/Eedvard/PWP/blob/master/wiki/test.png?raw=true)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
