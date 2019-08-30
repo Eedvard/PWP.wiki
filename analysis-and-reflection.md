@@ -80,7 +80,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 We originally wanted to have functionality to add all ingredients of a recipe to shopping list but it was left out of the project. Other functionality that was thought of but was left out was rating or like system for recipes. The first one of those functionalities would be really easy to implement and the like system would be easy too but would require adding or changing the database models.
 
-The client is really barebone and we should design completely new one that works in a browser.
+The client is really barebones and we should design completely new one that works in a browser.
 
 
 ## Lessons learnt
@@ -161,7 +161,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 Easiest parts where the ones that we were more familiar with like database design and implementation.
 
-Hardest parts were some of the new stuff. At first, the hypermedia caused a lot of confusion and we had to remake a lot of it later to make it function properly.
+Hardest parts were some of the new stuff. At first, the hypermedia caused a lot of confusion and we had to remake a lot of it later to make it function properly. There were also some small technical issues with setting up the test environment on the selected IDE but they did not hinder the workflow too much.
 
 ## Comments about the course
 
@@ -240,7 +240,7 @@ This section should not contain anything. Just be sure that meeting notes and re
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Writing analysis|Eetu Haapamäki|1h| 
-|||| 
+|Writing analysis|Samuli Helttunen|1h| 
 |||| 
 |||| 
 |||| 
