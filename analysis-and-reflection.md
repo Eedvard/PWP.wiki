@@ -237,7 +237,7 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Writing analysis|Eetu Haapamäki|1h| 
 |||| 
 |||| 
 |||| 
